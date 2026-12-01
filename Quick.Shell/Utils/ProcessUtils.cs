@@ -15,7 +15,7 @@ public class ProcessUtils
         psi.UseShellExecute = false;
         if (OperatingSystem.IsWindows())
         {
-            var encoding = Encoding.GetEncoding(Thread.CurrentThread.CurrentCulture.TextInfo.ANSICodePage);
+            var encoding = CodePagesEncodingProvider.Instance.GetEncoding(Thread.CurrentThread.CurrentCulture.TextInfo.ANSICodePage);
             psi.StandardOutputEncoding = encoding;
             psi.StandardErrorEncoding = encoding;
             psi.StandardInputEncoding = encoding;

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Quick.Shell.Test/Quick.Shell.Test.csproj" />
+  <Project Path="Quick.Shell/Quick.Shell.csproj" />
+</Solution>
